@@ -1,0 +1,10 @@
+[project]
+name = "bookq"
+version = "0.1.0"
+description = "Book Quote Collector CLI"
+requires-python = ">=3.9"
+dependencies = []
+
+[project.scripts]
+bookq = "bookq.cli:main"
+

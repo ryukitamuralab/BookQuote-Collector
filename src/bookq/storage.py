@@ -23,6 +23,7 @@ class Quote:
 
 
 def ensure_storage() -> None:
+    # Keep creation explicit and readable
     DATA_DIR.mkdir(parents=True, exist_ok=True)
     if not DATA_FILE.exists():
         DATA_FILE.touch()
@@ -48,4 +49,3 @@ def iter_quotes() -> Iterable[Quote]:
 
 def now_iso() -> str:
     return datetime.utcnow().isoformat(timespec='seconds') + 'Z'
-

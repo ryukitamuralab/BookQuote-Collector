@@ -30,8 +30,7 @@ bookq export md quotes.md
 ```
 
 ## Data Location
-By default quoted data is written to `.bookq/quotes.jsonl` relative to the repository root.
+By default quote data is written to `.bookq/quotes.jsonl` relative to the repository root.
 
 ## License
 MIT
-
